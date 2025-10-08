@@ -1,0 +1,33 @@
+SN74LS00DB
+Quadruple 2-input NAND gate
+The SNx4xx00 devices contain four independent, 2-input NAND gates. The devices perform the Boolean function Y = not(A.B) or Y = not(A) + not(B) in positive logic.
+0
+0
+3.3 2.5 0.0 0.0
+0.8
+2.0
+SN74LS02D
+Quadruple 2-input NOR gate
+The SNx4xx02 devices contain four independent, 2-input NOR gates. The devices perform the Boolean function Y = not(A+B) or Y = not(A).not(B) in positive logic.
+0
+1
+5.0 3.3 2.5 0.0 
+0.8
+2.0
+SN74LS04N
+Hex inverters
+The SNx4xx04 devices contain six independent inverters. The devices perform the Boolean function Y = not(A) in positive logic.
+0
+2
+5.0 3.3 2.5 0.0 
+0.8
+2.0
+SN74LS08DBR
+Quadruple 2-input AND gate
+The SNx4xx08 devices contain four independent, 2-input AND gates. The devices perform the Boolean function Y = A.B in positive logic.
+0
+0
+5.0 3.3 2.5 1.8 
+0.1
+2.5
+
